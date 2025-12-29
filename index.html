@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Christmas Tree</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <svg class="tree-svg" viewBox="0 0 300 450">
+            <!-- ستاره بالای درخت -->
+            <path class="star" d="M150 25 L162 45 L186 50 L170 70 L176 95 L150 83 L124 95 L130 70 L114 50 L138 45 Z" fill="#ffd700"/>
+            
+            <!-- خط پیوسته درخت کریسمس کامل و متقارن (از هر دو طرف کامل) -->
+            <path class="tree-line" 
+                  d="M150 60 
+                     L120 100 L180 100 
+                     L100 140 L200 140 
+                     L80 180 L220 180 
+                     L70 220 L230 220 
+                     L60 260 L240 260 
+                     L50 300 L250 300 
+                     L40 340 L260 340 
+                     L150 380 
+                     L150 410 
+                     L130 410 L170 410 Z"
+                  fill="none" 
+                  stroke="#ffaa00" 
+                  stroke-width="7" 
+                  stroke-linecap="round"/>
+        </svg>
+        
+        <div class="message">Merry Christmas!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
